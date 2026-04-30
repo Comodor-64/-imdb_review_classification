@@ -78,6 +78,7 @@ PALETTE = {
 
 st.set_page_config(
     page_title="IMDB Sentiment Models",
+    page_icon="🎬",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -633,7 +634,7 @@ def model_result_card(name: str, probability: float) -> None:
 
 
 def overview_page() -> None:
-    st.title(t("IMDB Duygu Analizi", "IMDB Sentiment Analysis"))
+    st.title(t("🎬 IMDB Duygu Analizi", "🎬 IMDB Sentiment Analysis"))
     st.caption(
         t(
             "Kaydedilmiş üç model için yerel CPU tahmini, test seti ölçümü ve yorum analizi.",
